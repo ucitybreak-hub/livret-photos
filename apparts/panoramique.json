@@ -116,7 +116,7 @@
       "icon": "stove",
       "title": "Cuisine",
       "cta": "Voir l'équipement",
-      "body": "<b>Plaque à induction</b> (Ikea). Les <b>deux foyers de gauche</b> affichent un « U » clignotant si le diamètre de la casserole est trop petit : utilisez de <b>plus grandes casseroles</b> ou le <b>foyer de droite</b>, compatible avec les petits contenants.<b>Micro-ondes, four, lave-vaisselle</b> (pastilles fournies), bouilloire, et tout le nécessaire (casseroles, poêles, ustensiles)."
+      "body": "<b>Plaque à induction</b>  Si « U » clignotant: le diamètre de la casserole est trop petit : utilisez de <b>plus grandes casseroles</b> ou le <b>foyer de droite</b>, compatible avec les petits contenants.<br><b>Four combiné Micro-ondes, </b> bouilloire, et tout le nécessaire (casseroles, poêles, ustensiles)."
     },
     {
       "icon": "coffee",
@@ -139,7 +139,7 @@
       "icon": "heat",
       "title": "Chauffage & clim",
       "cta": "Comment ça marche",
-      "body": "<b>Hiver</b> — radiateurs à sonde réglés sur <b>20 °C</b> (coupure automatique au-dessus). Inactif l'été.<b>Été</b> — <b>climatiseur mobile</b> sur la mezzanine. Pour un meilleur rendement : baissez les stores des Velux, ouvrez des fenêtres opposées pour créer un courant d'air, et laissez à l'appareil le temps de faire baisser la température."
+      "body": "<b>Hiver</b> — radiateurs à sonde réglés sur <b>20 °C</b> (coupure automatique au-dessus). <br>Vous pouvez toutefois régler les thermostat muraux si vous avez besoin de modifier la température <br>Inactif l'été.<br><b>Été</b> — <b>climatiseur mobile</b> sur la mezzanine. Pour un meilleur rendement : baissez les stores des Velux, ouvrez des fenêtres opposées pour créer un courant d'air, et laissez à l'appareil le temps de faire baisser la température."
     },
     {
       "icon": "supply",
