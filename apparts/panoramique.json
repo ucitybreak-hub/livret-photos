@@ -109,7 +109,8 @@
     {
       "icon": "tv",
       "title": "Télévision",
-      "sub": "Box SFR + applis (Netflix…)"
+      "sub": "TV TNT + applis (Netflix…)",
+      "body": "C'est une tv connectée, par défaut la source est sur l'antenne hertzienne mais elle est aussi relié à internet si vous souhaitez utiliser vos identifiants"
     },
     {
       "icon": "stove",
