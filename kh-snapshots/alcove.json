@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T04:00:30.430Z",
+  "fetched_at": "2026-12-07T04:00:23.026Z",
   "property_uuid": "29b1a9aa-9359-4f13-9af9-e615bb2bafe4",
   "property_name": "L'Alcôve",
   "source": "referentiel-get",
@@ -16,7 +16,7 @@
           "is_edited": true
         },
         {
-          "content": "Adresse : 3 rue Valfrenière, 69001 Lyon",
+          "content": "Adresse : 3 rue Valfenière, 69001 Lyon",
           "is_edited": true
         },
         {
@@ -24,7 +24,7 @@
           "is_edited": true
         },
         {
-          "content": "Agencement : Appartement de type alcôve. Séjour avec canapé-lit (literie rangée dans l'étagère à droite du canapé, non préparé à l'arrivée pour optimiser l'espace). Cuisine équipée au-dessus de laquelle se trouve un grand placard (fer à repasser). Salle de bain avec sèche-serviettes et lave-linge (prise en haut à gauche du miroir). Deux lits (2 serviettes de bain par lit fournies). Placards dans le salon : deux grandes portes réservées aux produits ménagers.",
+          "content": "Agencement : Appartement de 4 voyageurs. Mezzanine basse (hauteur 1,25 m) avec un lit double de 140. En dessous, dans le séjour, un canapé-lit pour deux personnes (literie rangée dans l'étagère à droite du canapé, non préparé à l'arrivée). Cuisine équipée, avec au-dessus un grand placard (fer à repasser). Salle de bain avec sèche-serviettes et lave-linge (prise en haut à gauche du miroir). 2 serviettes de bain par lit. Placards du salon : les deux grandes portes sont réservées aux produits ménagers.",
           "is_edited": true
         }
       ]
